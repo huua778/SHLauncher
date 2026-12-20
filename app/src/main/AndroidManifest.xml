@@ -3,8 +3,9 @@
 
     <application
         android:allowBackup="false"
+        android:forceDarkAllowed="false"
         android:label="SH启动器"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
